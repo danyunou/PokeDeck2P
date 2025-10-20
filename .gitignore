@@ -1,0 +1,20 @@
+# Node
+node_modules/
+dist/
+.env
+.env.*
+npm-debug.log*
+
+# Angular build outputs
+PokeDeck-front/.angular/
+PokeDeck-front/dist/
+PokeDeck-front/node_modules/
+
+# Facturas y subidas
+PokeDeck-api/facturas/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

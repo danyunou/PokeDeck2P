@@ -1,0 +1,12 @@
+<div *ngIf="producto" class="detalle-container">
+  <h2>{{ producto.nombre }}</h2>
+
+<img class="detalle-img" [src]="backendImg(producto.imageUrl)" [alt]="producto.nombre" />
+
+  <p>{{ producto.descripcion }}</p>
+  <p><strong>Precio:</strong> ${{ producto.precio }}</p>
+  <p><strong>Stock:</strong> {{ producto.stock }}</p>
+
+  <button (click)="agregarAlCarrito()">Agregar al carrito</button>
+  <button (click)="volver()">Volver al catálogo</button>
+</div>

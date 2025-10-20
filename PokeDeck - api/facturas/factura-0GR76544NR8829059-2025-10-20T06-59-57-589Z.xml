@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<factura>
+  <transaccionId>0GR76544NR8829059</transaccionId>
+  <productos>
+    <producto>
+      <id>68f5c1aec598d9c04a66c294</id>
+      <nombre>Scarlet Violet — Surging Sparks Elite Trainer Box</nombre>
+      <cantidad>1</cantidad>
+      <precio>1200.00</precio>
+    </producto>
+  </productos>
+  <total>1200.00</total>
+</factura>

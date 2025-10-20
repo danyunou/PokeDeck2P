@@ -1,0 +1,21 @@
+<div class="catalogo-header">
+  <button (click)="irAlCarrito()">🛒 Ver Carrito</button>
+</div>
+
+<h2 class="titulo">Bienvenido a PokeDeck</h2>
+<h2 class="titulo">Catálogo de Productos</h2>
+
+<div class="catalogo-container">
+  <div class="producto-card" *ngFor="let p of productos">
+    <img class="producto-img" [src]="'http://localhost:3000/' + p.imageUrl" alt="{{ p.nombre }}" />
+
+    <h3>{{ p.nombre }}</h3>
+    <p><strong>${{ p.precio }}</strong></p>
+    <p>Stock: <span [style.color]="p.stock > 0 ? 'green' : 'red'">{{ p.stock }}</span></p>
+
+    <div class="boton-contenedor">
+      <button (click)="agregarAlCarrito(p)">Agregar al carrito</button>
+      <button (click)="verMas(p._id)">Ver más</button>
+    </div>
+  </div>
+</div>

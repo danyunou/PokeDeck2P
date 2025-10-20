@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<factura>
+  <transaccionId>40V501475C757350U</transaccionId>
+  <productos>
+    <producto>
+      <id>68f5c1aec598d9c04a66c293</id>
+      <nombre>Scarlet Violet — Prismatic Evolutions Elite Trainer Box</nombre>
+      <cantidad>1</cantidad>
+      <precio>1159.00</precio>
+    </producto>
+  </productos>
+  <total>1159.00</total>
+</factura>
